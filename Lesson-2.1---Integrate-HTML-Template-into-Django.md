@@ -164,7 +164,12 @@ Enjoy!
 The full working project can be found here:
 https://github.com/kode2go/django/tree/main/lesson2
 
+# Note
 
+The folder structure we proposed is not ideal as an app should have been created. But it can be complex for new students to understand that just yet so we went with the quickest and easiest way to create the site. See this site for references on best practices for folder structure:
+
+
+https://learndjango.com/tutorials/template-structure
 
 
 

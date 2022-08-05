@@ -135,25 +135,60 @@ And then save the file:
 
 ![image](https://user-images.githubusercontent.com/29664888/183086170-b1a9a1fc-3ae5-424f-98c5-b970dbe9e63e.png)
 
-16. Now go back to the `mysite/` folder
-
-![image](https://user-images.githubusercontent.com/29664888/183086289-a10bc34b-5c10-484e-a30f-1909555c0e72.png)
-
-17. Now on your local machine where you got your website working in lesson 2.1, zip the `static` and `templates` folders. Again, you can find the folders here:
+16. Now on your local machine where you got your website working in lesson 2.1, zip the `static` and `templates` folders. Again, you can find the folders here:
 https://github.com/kode2go/django/tree/main/lesson2/tropiko
 
-18. Now open a new tab by clicking on `Open Bash console here`:
+17. Now go back to the `mysite/` folder and upload the `static.zip` file and `templates.zip`
 
-And upload the `static.zip` folder
-![image](https://user-images.githubusercontent.com/29664888/183087082-360f5abc-30b8-4cca-a7b0-69c133fc333d.png)
+![image](https://user-images.githubusercontent.com/29664888/183090656-f1e71849-4184-4236-99e7-5e7f754ab470.png)
 
-
-
-![image](https://user-images.githubusercontent.com/29664888/183087177-39cc1023-053c-4e00-964b-15e2d3f296e1.png)
-
-and type `unzip static.zip`:
+18. Then click on `Open Bash console here` so you will see the following. Now type `unzip static.zip` so you will see:
 
 ![image](https://user-images.githubusercontent.com/29664888/183087723-328a9f44-7e89-4e51-ae70-040055f079d5.png)
+
+19. Now type `unzip templates.zip` so you will see the following:
+
+![image](https://user-images.githubusercontent.com/29664888/183091099-282bc603-fb4e-47c5-9c9a-0326caf133b7.png)
+
+20. Now at the top right of the screen click on `Files`:
+
+![image](https://user-images.githubusercontent.com/29664888/183091269-84f8ca93-406c-4baa-b4bf-235682dbe0ec.png)
+
+21. Then click on `mysite/`:
+
+![image](https://user-images.githubusercontent.com/29664888/183091353-9f39ac7b-0c82-4bfe-8f5e-d855a0cb7363.png)
+
+22. Delete the `static.zip` and `templates.zip` files:
+
+![image](https://user-images.githubusercontent.com/29664888/183091484-38625afa-1d9c-4e30-81ae-96159e43329c.png)
+
+23. Now go to the `Web` tab:
+
+![image](https://user-images.githubusercontent.com/29664888/183091551-9029b1d8-c2e0-42ec-a2ca-6e4c53386cc3.png)
+
+24. Click on `Reload djangoninja41.pythonanywhere.com`:
+
+![image](https://user-images.githubusercontent.com/29664888/183091642-dc6476f0-fa49-4fcd-8e8b-7fc29a1dd7da.png)
+
+25. Then click on the link `djangoninja41.pythonanywhere.com` so you will see your live site:
+
+![image](https://user-images.githubusercontent.com/29664888/183091827-d800c6c4-363f-4ce2-9571-afc485b8e1d2.png)
+
+Well done if you got this far!
+
+Note, that this a beginner account so your site will only be up for 3 months. If you upgrade your account to a paid one it will be live permanently. 
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

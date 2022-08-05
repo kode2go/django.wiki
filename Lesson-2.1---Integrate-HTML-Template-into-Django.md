@@ -116,6 +116,9 @@ The site is there but the `html` files are not serving the `static` file correct
 
 Now run your server again and you should see the CSS, JS, and Images appear.
 
+![image](https://user-images.githubusercontent.com/29664888/183081998-9d9dafc5-2f48-45c5-98fb-869434f2204f.png)
+
+
 Now do the same find and replace for the other `html` files.
 
 11. If you click on the menu items you will noticed that they do not redirect correctly as you need to update them. Go to `index.html` and replace:
@@ -156,11 +159,10 @@ Do the same for the other `html` files.
 
 And that is your site is now running locally...let us know put it on a cloud!
 
-
-
 Enjoy!
 
 The full working project can be found here:
+https://github.com/kode2go/django/tree/main/lesson2
 
 
 

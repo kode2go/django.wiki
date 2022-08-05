@@ -27,10 +27,10 @@ So we are going to follow the following steps:
 
 ## Building your HTML Front End Site
 
-1. Create a new Django project called `tropika`:
+1. Create a new Django project called `tropiko`:
 
 ```python
-django-admin startproject tropika
+django-admin startproject tropiko
 ```
 
 2. Do a migrate:
@@ -62,7 +62,7 @@ STATICFILES_DIRS = [ os.path.join(BASE_DIR,'static')]
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 ```
 
-5. Now go to `tropika/urls.py` file and add the following:
+5. Now go to `tropiko/urls.py` file and add the following:
 
 ```python
 from django.contrib import admin

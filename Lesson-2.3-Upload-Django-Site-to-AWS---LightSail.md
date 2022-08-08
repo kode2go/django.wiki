@@ -11,6 +11,14 @@ This lesson shows you how to publish a Django site on AWS LightSail
 
 4. Login in to terminal via ssh
 
+# Setup A Firewall
+
+```
+sudo ufw app list 
+sudo ufw allow OpenSSH
+sudo ufw enable 
+```
+
 # Configuring Server
 
 1. Update and Upgrade:

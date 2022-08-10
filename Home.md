@@ -37,6 +37,6 @@ This is what you will create in the end:
 
 So lets get started with lesson 1 below or click on the other lessons on the side of the page:
 
-[Lesson 1.1: Environment Setup](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.1:-Environment-Setup)
+
 
 

@@ -42,7 +42,13 @@ sudo pip install gunicorn
 django-admin startproject tutorial
 ```
 
-3. Create a new gunicorn service:
+3. Create a new gunicorn service by creating the following file:
+
+```
+sudo nano /etc/systemd/system/gunicorn.service
+```
+
+With:
 
  Note that `ExecStart` must be one line
 
@@ -80,6 +86,12 @@ sudo systemctl enable gunicorn
 ```
 
 6. Setup Nginx configuration:
+
+Create a file:
+
+```
+sudo nano /etc/nginx/sites-available/tutorial
+```
 
 ```
 server {

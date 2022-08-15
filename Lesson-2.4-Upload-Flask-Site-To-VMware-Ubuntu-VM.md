@@ -1,5 +1,9 @@
 
-This lesson shows you how to publish a Django site on AWS LightSail
+This lesson shows you how to publish a Flast App on Ubuntu VM
+
+![image](https://user-images.githubusercontent.com/29664888/184581149-b2a7c871-c6a0-4294-af99-12b8751fb3f5.png)
+
+![image](https://user-images.githubusercontent.com/29664888/184581181-c646b604-392b-4214-b5c1-bf82aa2bbf69.png)
 
 # Environment Setup
 

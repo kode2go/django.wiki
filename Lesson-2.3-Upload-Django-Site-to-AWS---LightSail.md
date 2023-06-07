@@ -222,6 +222,33 @@ python3 manage.py collectstatic
 
 # Debugging
 
+
+## 1 502 Error - Bad Gateway, NGinx does not have permissions:
+
+Adjust permissions if necessary: If the permissions are incorrect, use sudo chown and sudo chmod commands to change the ownership and permissions accordingly. For example:
+
+```
+sudo chown ubuntu:www-data /home/ubuntu/tutorial/tutorial.sock to change the ownership of the socket file.
+sudo chown -R ubuntu:ubuntu /home/ubuntu/tutorial to change the ownership of the directory and its contents.
+sudo chmod g+x /home to add execute permissions for the group on the /home directory.
+
+```
+
+Check permissions
+
+```
+sudo ls -ld / /home /home/ubuntu /home/ubuntu/tutorial /home/ubuntu/tutorial/tutorial.sock
+```
+
+Final Fix:
+
+```
+ubuntu@ip-172-26-12-194:~$ sudo chmod 775 /home/ubuntu
+ubuntu@ip-172-26-12-194:~$ sudo systemctl restart gunicorn
+sudo systemctl restart nginx
+```
+
+## 2
 https://serverfault.com/questions/892944/gunicorn-not-creating-socket-on-nginx
 
 sudo systemctl status gunicorn
@@ -234,7 +261,11 @@ https://owlhowto.com/how-to-change-default-index-page-on-nginx/
 
 # References:
 
+https://www.youtube.com/watch?v=maEvGfJKWdU
+
 https://www.skillsugar.com/how-to-deploy-django-with-nginx-gunicorn-to-live-server-ubuntu-2104
 https://linuxhint.com/create_django_app_ubuntu/
 
 http://www.learningaboutelectronics.com/Articles/How-to-run-a-django-website-on-a-live-server-with-linux.php
+
+

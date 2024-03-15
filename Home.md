@@ -27,11 +27,8 @@ The first lesson consists of 4 parts:
 3. [Lesson 1.3: HTML Setup](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.3:-HTML-Setup)
 4. [Lesson 1.4: Personalize Your Website](https://github.com/bbdev18/Django_2_Go/wiki/Lesson-1.4:-Personalize-Your-Website)
 
-This is what you will create in the end:
 
-![image](https://user-images.githubusercontent.com/63326895/111407330-557b4080-86dc-11eb-8292-e92605d400a9.png)
-
-So lets get started with lesson 1 below or click on the other lessons on the side of the page:
+So lets get started with lesson 1
 
 
 

@@ -1,7 +1,7 @@
 # Lesson 2.6 Automated Django Project With App + FrontEnd
 
 
-You will links to these resources:
+You will need the following resources:
 https://github.com/kode2go/django/tree/main/lesson2_6/resources
 
 

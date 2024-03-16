@@ -8,6 +8,8 @@ https://www.free-css.com/free-css-templates/page279/tropiko
 
 Go ahead and download and unzip the folder so you should have the following files and folders:
 
+https://www.free-css.com/assets/files/free-css-templates/download/page279/tropiko.zip
+
 ```
 tropiko-html:
 - css/
@@ -109,6 +111,10 @@ urlpatterns = [
 The site is there but the `html` files are not serving the `static` file correctly yet.
 
 10. Go into `index.html` and do a find and replace for the following:
+
+```
+sed -i 's/js\//\/static\/js\//g; s/css\//\/static\/css\//g; s/images\//\/static\/images\//g' index.html
+```
 
 - Find: `js/` -> Replace: `/static/js/`
 - Find: `css/` -> Replace: `/static/css/`
